@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Correctless is no longer recommended, and this repository is archived.**
+>
+> Correctless was an early attempt to impose a correctness-oriented development workflow on earlier AI coding models. The models have since improved so much that Correctless now only adds ceremony and burns tokens for no gain, or even negative gain. The repository is kept read-only for reference and is no longer maintained.
+
 <p align="center">
   <img src="assets/logo.png" alt="Correctless" width="400">
 </p>
